@@ -1,4 +1,4 @@
-# Лабораторные работы №2–10: Node.js, HTTP, REST API, Express, View Engine, базы данных, валидация и ошибки, аутентификация
+# Лабораторные работы №7–10: Node.js, HTTP, REST API, Express, View Engine, базы данных, валидация и ошибки, аутентификация
 
 ## Запуск
 ```
@@ -35,7 +35,7 @@ npm run dev:views    # то же через nodemon
 | POST | `/` | `POST request received` |
 | любой другой | — | 404 |
 
-## Лаб. 4 — проектирование REST API (ресурс students)
+## Лаб.  — проектирование REST API (ресурс students)
 | Метод | URI | Request Body | Ответ |
 |-------|-----|--------------|-------|
 | GET | `/students` | не нужен | 200, массив всех студентов |
@@ -88,7 +88,7 @@ Client
 
 CRUD: Create - POST, Read - GET, Update - PUT, Delete - DELETE (ресурс `/students`).
 
-## Лаб. 5 — Express (app.js, порт 3001)
+## Лаб.  Express (app.js, порт 3001)
 Файлы: `app.js`, `routes/students.js`, папка `public/` (index.html, form.html, ajax.html, ajax.js, style.css).
 
 | Тема руководства | Где в коде |
@@ -107,7 +107,7 @@ CRUD: Create - POST, Read - GET, Update - PUT, Delete - DELETE (ресурс `/s
 
 REST API `/students` на Express работает так же, как в лабе 4: GET, GET по id, POST, PUT (полная замена), PATCH (частично), DELETE.
 
-## Лаб. 6 — View Engine (views-app.js, порт 3002)
+## Лаб.  — View Engine (views-app.js, порт 3002)
 Файлы: `views-app.js`, папка `views/` (hbs, ejs, pug), `public/views.css`.
 Одни и те же страницы (главная, список студентов, один студент) сделаны тремя шаблонизаторами: `/hbs`, `/ejs`, `/pug`.
 
@@ -133,7 +133,7 @@ REST API `/students` на Express работает так же, как в лаб
 | `/ejs` | `public/themes/ejs.css` | яркий и наклонный, как в королевской битве |
 | `/pug` | `public/themes/pug.css` | милый мопс (pug по-английски порода собак) |
 
-## Лаб. 7 — базы данных (MongoDB, MySQL, Sequelize)
+## Лаб.  — базы данных (MongoDB, MySQL, Sequelize)
 Настройки подключения: `config.js` (или переменные окружения `MONGO_URL`, `MYSQL_HOST`, `MYSQL_USER`, `MYSQL_PASSWORD`, `MYSQL_DATABASE`).
 Нужны запущенные MongoDB (порт 27017) и MySQL (порт 3306). База `studentsdb` в MySQL создаётся сама, таблицы и данные тоже (из `students.json`).
 
@@ -148,7 +148,7 @@ REST API `/students` на Express работает так же, как в лаб
 
 Связи в Sequelize: один-ко-многим (группа и студенты), один-к-одному (студент и профиль), многие-ко-многим (студенты и курсы через таблицу `enrollments`).
 
-## Лаб. 8 — валидация и обработка ошибок (встроена в приложения лабы 7)
+## Лаб.  — валидация и обработка ошибок (встроена в приложения лабы 7)
 Приложения `sequelize-app.js` (3005), `mysql-app.js` (3004) и `mongo-app.js` (3003) используют общие модули:
 
 | Файл | Что делает |
@@ -177,7 +177,7 @@ REST API `/students` на Express работает так же, как в лаб
 
 Формат любой ошибки: `{ status, error, message, details?, path, timestamp }`.
 
-## Лаб. 9-10 — аутентификация и авторизация (auth-app.js, порт 3007)
+## Лаб.  аутентификация и авторизация (auth-app.js, порт 3007)
 Запуск: `npm run auth`, затем в браузере `http://localhost:3007` (страница `public/auth`) или Postman.
 Пользователи хранятся в MySQL (таблица `users`), пароли только в виде хэша bcrypt (`bcryptjs`), токены JWT (`jsonwebtoken`).
 
