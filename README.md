@@ -23,7 +23,7 @@ npm run dev:views    # то же через nodemon
 | `modules/logger.js` | Логирование запросов через `events` и запись в `server.log` |
 | `lab2/demo.js` | Модули, `global`, `process.argv`, потоки, `pipe` |
 
-## Лаб. 3 — endpoint-ы
+## Лаб.  — endpoint-ы
 | Метод | URL | Результат |
 |-------|-----|-----------|
 | GET | `/` | HTML-страница |
@@ -124,7 +124,7 @@ REST API `/students` на Express работает так же, как в лаб
 
 В EJS нет встроенного layout, поэтому шапка и подвал подключаются через `include` (partials/header и partials/footer).
 
-### Темы оформления (лаба 6)
+### Темы оформления 
 Каждый движок имеет свой стиль, подключённый в шаблоне после `views.css`:
 
 | Раздел | Файл стиля | Стиль |
