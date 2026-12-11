@@ -216,7 +216,6 @@ npm install
 npm run auth
 ```
 
-Откройте в браузере: [http://localhost:3007](http://localhost:3007).
 
 ### Возможности сайта
 
